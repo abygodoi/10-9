@@ -77,5 +77,6 @@ if ($acao == "consultar") {
 }
 
 $conexao->close();
-
+$conexao = new mysqli("127.0.0.1", "root", "root", "bibidev", 8889);
+$conexao->set_charset("utf8mb4");
 ?>
