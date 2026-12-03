@@ -1,0 +1,121 @@
+@charset "utf-8";
+*{
+    padding: 0;
+    margin: 0;
+}
+:root{
+    color:black;
+}
+body{
+  /*  background-color: pink;*/
+  body {
+    background-color: #f5eef8;
+    font-family: Arial, sans-serif;
+}
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+.imagem-principal{
+    display: block;
+    margin: auto;
+    width: 80%;
+}
+.principal{
+    width: 75%;
+    background-color: rgba(128, 0, 128,0.5);
+    margin: auto;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', sans-serif ;
+    font-size: 20px;
+    line-height: 25px;/*altura entre as linhas*/
+    padding: 20px;
+    text-align: justify;
+}
+header{
+    color: purple;
+    background-color: black;
+    /*altura
+    height: 300px;
+    largura*/
+    width: 80%;
+    padding: 10px 15px 20px 30px;
+    border:5px dashed purple;
+    border-radius: 10px;
+    margin:0 auto 30px;
+}
+nav{
+    background-color: darkviolet;
+    width: 80px;
+    box-sizing: border-box;
+    margin: auto;
+}
+li{
+    list-style: none;
+}
+a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+a:hover{
+    background-color: violet;
+}
+.imagem-principal{
+    /*width: 30%; */
+    float: right;
+}
+ .container{
+    clear: right;
+    display: flex;
+   background-color: rgba(128, 0, 128, 0.5);
+ }
+ .item{
+    width: 30%;
+ }
+ /*img que está dentro da classe item*/
+ .item img{
+  width: 100%;
+ }
+ main {
+    width: 80%;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid purple;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: purple;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid purple;
+}
